@@ -15,3 +15,4 @@ IBM Z | COBOL | JCL | REXX | Zowe | z/OS | DB2 | IBM MQ | watsonx AI | DevOps
 - IBM watsonx AI certified
 - Zowe certified
 - IBM Z Xplore badge (Credly verified)
+- Jenkins pipeline running Zowe CLI (CI/CD foundation for z/OS)
